@@ -99,7 +99,9 @@ const FONTS: Font[] = [
     files: [
       {
         hash: "a3820003227d4abe31fe28b493200d94a849ccfd078b50a019264f70353020b0",
-        url: ["https://mirrors.ctan.org/fonts/fandol/FandolSong-Regular.otf"],
+        url: [
+          "https://mirrors.ctan.org/obsolete/fonts/fandol/FandolSong-Regular.otf",
+        ],
       },
     ],
   },
@@ -108,7 +110,9 @@ const FONTS: Font[] = [
     files: [
       {
         hash: "4afa97aa8751e0118617df88272b58d43691b5cffb7ea024c4580496e9f34d28",
-        url: ["https://mirrors.ctan.org/fonts/fandol/FandolHei-Regular.otf"],
+        url: [
+          "https://mirrors.ctan.org/obsolete/fonts/fandol/FandolHei-Regular.otf",
+        ],
       },
     ],
   },
@@ -117,7 +121,9 @@ const FONTS: Font[] = [
     files: [
       {
         hash: "ea7e7fb4f9b3ac694a68d43946e04d21deed6e8c29a7c2d3081e1a4138f2f827",
-        url: ["https://mirrors.ctan.org/fonts/fandol/FandolKai-Regular.otf"],
+        url: [
+          "https://mirrors.ctan.org/obsolete/fonts/fandol/FandolKai-Regular.otf",
+        ],
       },
     ],
   },
@@ -126,7 +132,9 @@ const FONTS: Font[] = [
     files: [
       {
         hash: "d838ad32ce2244d8144f408c37fe71065aba6fbbc80759a4d2aa2033948d5bc9",
-        url: ["https://mirrors.ctan.org/fonts/fandol/FandolFang-Regular.otf"],
+        url: [
+          "https://mirrors.ctan.org/obsolete/fonts/fandol/FandolFang-Regular.otf",
+        ],
       },
     ],
   },
