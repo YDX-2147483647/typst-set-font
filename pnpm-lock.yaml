@@ -61,8 +61,8 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(prettier@3.9.9)
       rust-just:
-        specifier: ^1.57.0
-        version: 1.57.0
+        specifier: ^1.60.0
+        version: 1.60.0
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -785,9 +785,9 @@ packages:
   evtd@0.2.4:
     resolution: {integrity: sha512-qaeGN5bx63s/AXgQo8gj6fBkxge+OoLddLniox5qtLAEY5HSnuSlISXVPxnSae1dWblvTh4/HoMIB+mbMsvZzw==}
 
-  execa@9.6.1:
-    resolution: {integrity: sha512-9Be3ZoN4LmYR90tUoVu2te2BsbzHfhJyfEiAVfz7N5/zv+jduIfLrV2xdQXOHbaD6KgpGdO9PRPM1Y4Q9QkPkA==}
-    engines: {node: ^18.19.0 || >=20.5.0}
+  execa@10.2.1:
+    resolution: {integrity: sha512-/Bofl3ZBh2Q4/PG0W63qFzP5vDAypi8Zc90UWTBzaDNIYiX7apPOd0N6L8hG8CojUdq4V51adu8BObP+iVsSTw==}
+    engines: {node: '>=22'}
 
   expect-type@1.4.0:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
@@ -1276,59 +1276,59 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  rust-just-darwin-arm64@1.57.0:
-    resolution: {integrity: sha512-PpORkamXOrnxncuvfNu8nvX53YERtOPrImoAj/Q1Jk0KRQb6MX6EOBZskmlmQghqrvl1eBCycFMZDAxAH3aLrQ==}
+  rust-just-darwin-arm64@1.60.0:
+    resolution: {integrity: sha512-LXFSJytoGiokE6DmXyORh7QWA6+a5Dnn4UMK/5skc9BbeDE+aSy0zcZgIpKlMigvolVsU+/OGU0z7KQl4qo/sA==}
     cpu: [arm64]
     os: [darwin]
 
-  rust-just-darwin-x64@1.57.0:
-    resolution: {integrity: sha512-iymQAFlNyxAeEinn9HlmE9xdjV3Oe9jSO2JkUry49WkPikT9M9sArKQHdRegZylVmRy3Az0K3Bj4gXCMEEe92Q==}
+  rust-just-darwin-x64@1.60.0:
+    resolution: {integrity: sha512-0jMHX5Z8UyrMvsUWdojo+UsTdzEMA6sWZ4adRCN9rhdRKAn5hlwfLUt7duSgay4G9yjlyJd68NF8djqMPHfzNw==}
     cpu: [x64]
     os: [darwin]
 
-  rust-just-linux-arm64@1.57.0:
-    resolution: {integrity: sha512-sEY/T0XBHDIdZASCkw5z5aZDrtsl3wq13dWKJZzKJTd3Xdd7hHweH5myAV4LwrvUic3jwQG80I/LCHknq7MgDA==}
+  rust-just-linux-arm64@1.60.0:
+    resolution: {integrity: sha512-5+2S3pNkj2LugH65Y9hGGswWTSKQeQRuoMA0aRCjug/rN65bCZbgnpDzPX+TV8ydPUs1X5+reJiIF3hmRKLX6w==}
     cpu: [arm64]
     os: [linux]
 
-  rust-just-linux-arm@1.57.0:
-    resolution: {integrity: sha512-KLTkzsMGWPcMEZr8MA4/9f8ngHGUJgg5v6xXZ7/eBGdBlluJzNSuNORo+DVyE7IqI3HsjaRm/zoCi78BW/x0lA==}
+  rust-just-linux-arm@1.60.0:
+    resolution: {integrity: sha512-5QVHUQ0x+/LhB+Xo6zYqzogO+qDWCs45TBCiQ/mxJOaiqZTKK/u5GTMFMVSmAkFlBOLIIigCLgFgns+CJNDluA==}
     cpu: [arm]
     os: [linux]
 
-  rust-just-linux-armv7@1.57.0:
-    resolution: {integrity: sha512-vLHCbM0Po/qQEkPUAf2PQeFYwIZWUuT+zrk2oF2gMQqYxrPlgjT9+oCXs7ke9zDEiCb8IP293I8cMVMM7cvQZg==}
+  rust-just-linux-armv7@1.60.0:
+    resolution: {integrity: sha512-yTEM4F0SXXTHTVeBzV4AdU7tyKQ2vYCRZ3U7H+HkBsH5/4XBJBSFBSfzL/kEySzf46Hw9YA5T/WlzbHgOglQYw==}
     cpu: [armv7]
     os: [linux]
 
-  rust-just-linux-loong64@1.57.0:
-    resolution: {integrity: sha512-8aA1VWWndxMhPUYBjAkJSEMVxaJXZ/gVSpdURiX6UEFTeyrw+1JIDIyOtVO37kehZbD3UL2CVilI6BfSbtChWw==}
+  rust-just-linux-loong64@1.60.0:
+    resolution: {integrity: sha512-k8/GX2ubw7DCwHkGwEsUd3gwF57TD38t+9R3q/2n4uEMV1BvSZxmIDsYCa0tnmAhhaLMlLlyXlNJCmkVl1WmrQ==}
     cpu: [loong64]
     os: [linux]
 
-  rust-just-linux-riscv64@1.57.0:
-    resolution: {integrity: sha512-wj75alp2hm4CKRXumsYR2Eheap9TapabagVIa8JU08S9FqIfp3gcSaf67Q1gQjnKaLDLmRaafzZfFhfchYEmgw==}
+  rust-just-linux-riscv64@1.60.0:
+    resolution: {integrity: sha512-exvGw3IWmrakfwl7NAqy94ngD+jpH+sVQ4GxwUwRH7olFFztk4vbk5u7+6CWhjYgDiENPbcF3ebNcWMtLanbLw==}
     cpu: [riscv64]
     os: [linux]
 
-  rust-just-linux-x64@1.57.0:
-    resolution: {integrity: sha512-HWBdWzRxdDEgh/7LZGGJHF0ntEGTOGK33ANHOYPqXiWX82WztvVceasCs+oHOR0bZnWlTDouH61EJ+AD03MfxA==}
+  rust-just-linux-x64@1.60.0:
+    resolution: {integrity: sha512-NM+VDcThsBDAJg8RyhbwyEsQwJ57ChdzdgNPlKxalqM7u106qN+2lGI4rUw86X7qzgSLJ5+JEBRZuly2VrWqsg==}
     cpu: [x64]
     os: [linux]
 
-  rust-just-windows-arm64@1.57.0:
-    resolution: {integrity: sha512-QXgP/q/lsRc1DpmJ2ESDgMLbDjWBkdqk1N9Rjh7KhGKw/9PmFeRCbOcCUL5Vl8E68o5FaT7ga0zxNS9x81TqSw==}
+  rust-just-windows-arm64@1.60.0:
+    resolution: {integrity: sha512-8BTi9pyk0ljkzMsV5IaUe6kU9yqRaBo2LsaWLMQH8EY6NQN+s0wtSv7k2NLUwP0jIHu2Ko33uEXiNNaNNKuX0A==}
     cpu: [arm64]
     os: [win32]
 
-  rust-just-windows-x64@1.57.0:
-    resolution: {integrity: sha512-ngfMHfX8yzjhCW4P2SmODPLumW7bUVK+RLoyyQgIhLarfnfAwdMGAAUlhhZjo4yg1NbChX/Vhp2yVevvxqw9Rg==}
+  rust-just-windows-x64@1.60.0:
+    resolution: {integrity: sha512-bOGN0cG+3NU7Fevbu4Ikitsi6MOvTxZKrRpTmBUmceJYWsaXodISjhJGlElSQ2ez4ZuqRtVl2diR9TxrjNqDmA==}
     cpu: [x64]
     os: [win32]
 
-  rust-just@1.57.0:
-    resolution: {integrity: sha512-mF4/BhBz0oFaH6tjULsTMNvAYiyEeffO5DJgcsmgQb58G16++x4jCyxm4BSKIKMagFEhUm44cYNx73xPkdLVGg==}
-    engines: {node: '>=20.19.0'}
+  rust-just@1.60.0:
+    resolution: {integrity: sha512-DM83y2Xt5w+rO094xW//u7640kdl2kzvs2qO0c/kVuiVoyABHVKNtBdHRH5hC4WTepX8BpgZxquV31+6Wtybaw==}
+    engines: {node: '>=22'}
     hasBin: true
 
   seemly@0.3.10:
@@ -1559,6 +1559,11 @@ packages:
     resolution: {integrity: sha512-hHrZl+0AsrUvqYPBXSXQ2QaSrO3razjeUseLAhJWlOS/Hdfw/Y2MU05fOTP1qn1A3121gMxsHLaEz2V6CkWdTg==}
     peerDependencies:
       vue: ^3.0.11
+
+  which-command@0.1.0:
+    resolution: {integrity: sha512-XZyoF5/5hZtXitIwzrU4NKK+Wtbb9aB9CezUEw2Q0wlYK8NUYQxC1rRXgNueYLtBAJwXIb+/tFVk4dozciNJMA==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   which@2.0.2:
     resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
@@ -2278,10 +2283,9 @@ snapshots:
 
   evtd@0.2.4: {}
 
-  execa@9.6.1:
+  execa@10.2.1:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
-      cross-spawn: 7.1.2
       figures: 6.1.0
       get-stream: 9.0.1
       human-signals: 8.0.1
@@ -2291,6 +2295,7 @@ snapshots:
       pretty-ms: 9.3.1
       signal-exit: 4.1.0
       strip-final-newline: 4.0.0
+      which-command: 0.1.0
       yoctocolors: 2.2.0
 
   expect-type@1.4.0: {}
@@ -2660,51 +2665,51 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.19
       '@rolldown/binding-win32-x64-msvc': 1.2.19
 
-  rust-just-darwin-arm64@1.57.0:
+  rust-just-darwin-arm64@1.60.0:
     optional: true
 
-  rust-just-darwin-x64@1.57.0:
+  rust-just-darwin-x64@1.60.0:
     optional: true
 
-  rust-just-linux-arm64@1.57.0:
+  rust-just-linux-arm64@1.60.0:
     optional: true
 
-  rust-just-linux-arm@1.57.0:
+  rust-just-linux-arm@1.60.0:
     optional: true
 
-  rust-just-linux-armv7@1.57.0:
+  rust-just-linux-armv7@1.60.0:
     optional: true
 
-  rust-just-linux-loong64@1.57.0:
+  rust-just-linux-loong64@1.60.0:
     optional: true
 
-  rust-just-linux-riscv64@1.57.0:
+  rust-just-linux-riscv64@1.60.0:
     optional: true
 
-  rust-just-linux-x64@1.57.0:
+  rust-just-linux-x64@1.60.0:
     optional: true
 
-  rust-just-windows-arm64@1.57.0:
+  rust-just-windows-arm64@1.60.0:
     optional: true
 
-  rust-just-windows-x64@1.57.0:
+  rust-just-windows-x64@1.60.0:
     optional: true
 
-  rust-just@1.57.0:
+  rust-just@1.60.0:
     dependencies:
-      execa: 9.6.1
+      execa: 10.2.1
       yargs: 18.2.0
     optionalDependencies:
-      rust-just-darwin-arm64: 1.57.0
-      rust-just-darwin-x64: 1.57.0
-      rust-just-linux-arm: 1.57.0
-      rust-just-linux-arm64: 1.57.0
-      rust-just-linux-armv7: 1.57.0
-      rust-just-linux-loong64: 1.57.0
-      rust-just-linux-riscv64: 1.57.0
-      rust-just-linux-x64: 1.57.0
-      rust-just-windows-arm64: 1.57.0
-      rust-just-windows-x64: 1.57.0
+      rust-just-darwin-arm64: 1.60.0
+      rust-just-darwin-x64: 1.60.0
+      rust-just-linux-arm: 1.60.0
+      rust-just-linux-arm64: 1.60.0
+      rust-just-linux-armv7: 1.60.0
+      rust-just-linux-loong64: 1.60.0
+      rust-just-linux-riscv64: 1.60.0
+      rust-just-linux-x64: 1.60.0
+      rust-just-windows-arm64: 1.60.0
+      rust-just-windows-x64: 1.60.0
 
   seemly@0.3.10: {}
 
@@ -2872,6 +2877,8 @@ snapshots:
       vdirs: 0.1.8(vue@3.5.43(typescript@6.0.3))
       vooks: 0.2.12(vue@3.5.43(typescript@6.0.3))
       vue: 3.5.43(typescript@6.0.3)
+
+  which-command@0.1.0: {}
 
   which@2.0.2:
     dependencies:

@@ -31,7 +31,7 @@
     "postcss-nesting": "^14.0.2",
     "prettier": "^3.9.9",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "rust-just": "^1.57.0",
+    "rust-just": "^1.60.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.0",
     "vite": "^8.3.7",
